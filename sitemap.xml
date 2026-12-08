@@ -112,4 +112,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://neoflowacademy.com/en/legal-notice.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://neoflowacademy.com/mentions-legales.html" />
   </url>
+  <url>
+    <loc>https://neoflowacademy.com/liens.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://neoflowacademy.com/liens.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoflowacademy.com/en/links.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoflowacademy.com/liens.html" />
+  </url>
+
+  <url>
+    <loc>https://neoflowacademy.com/en/links.html</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://neoflowacademy.com/liens.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://neoflowacademy.com/en/links.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://neoflowacademy.com/liens.html" />
+  </url>
+
 </urlset>

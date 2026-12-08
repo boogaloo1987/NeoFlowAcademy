@@ -8,7 +8,7 @@
   --accent: #a3121f;
   --accent-hover: #c81a2a;
   --accent-bright: #a3121f;
-  --accent-signature: #9a7424;
+  --accent-signature: #876520; /* 08/12/2026 : #9a7424 → contraste 5,4:1 sur blanc (audit impeccable) */
   --border: #e3e0da;
   --radius: 3px;
 
@@ -55,7 +55,8 @@ h1, h2, h3 {
 
 h1 { font-size: clamp(2.5rem, 6vw, 4.5rem); }
 h2 { font-size: clamp(1.8rem, 4vw, 2.6rem); }
-h3 { font-size: 1.3rem; text-transform: uppercase; letter-spacing: 0.08em; }
+h3,
+h2.titre-h3 { font-size: 1.3rem; text-transform: uppercase; letter-spacing: 0.08em; } /* titre-h3 : vrai h2 (plan lu par Google) avec l'allure d'un h3, 08/12/2026 */
 
 p { margin: 0 0 1em; }
 
@@ -313,7 +314,8 @@ p { margin: 0 0 1em; }
   bottom: 22px;
 }
 
-.porte-texte h3 {
+.porte-texte h3,
+.porte-texte h2.titre-h3 {
   font-family: var(--font-display);
   font-size: 2.4rem;
   font-weight: 400;
@@ -427,7 +429,7 @@ p { margin: 0 0 1em; }
 }
 
 .prose {
-  max-width: 720px;
+  max-width: 66ch; /* 08/12/2026 : lignes de moins de 80 signes (audit) */
   color: var(--text-muted);
   font-size: 1.05rem;
 }
@@ -492,7 +494,8 @@ p { margin: 0 0 1em; }
   padding: 36px;
 }
 
-.creation-card h3 {
+.creation-card h3,
+.creation-card h2.titre-h3 {
   font-size: 1.8rem;
   margin-bottom: 0.3em;
 }
@@ -622,7 +625,8 @@ p { margin: 0 0 1em; }
   margin-bottom: 0.4em;
 }
 
-.timeline-head h3 {
+.timeline-head h3,
+.timeline-head h2.titre-h3 {
   font-size: 1.25rem;
   margin: 0;
 }
@@ -697,7 +701,8 @@ p { margin: 0 0 1em; }
   margin-top: 2.5em;
 }
 
-.highlight-card h3 {
+.highlight-card h3,
+.highlight-card h2.titre-h3 {
   font-size: 1.6rem;
   margin-bottom: 0.4em;
 }
@@ -748,7 +753,8 @@ p { margin: 0 0 1em; }
   font-weight: 400;
 }
 
-.agenda h3 {
+.agenda h3,
+.agenda h2.titre-h3 {
   margin: 0;
   font-size: 1.05rem;
 }
@@ -1196,7 +1202,7 @@ p { margin: 0 0 1em; }
 }
 
 .lecon-section .prose {
-  max-width: none;
+  max-width: 66ch; /* 08/12/2026 : lignes de moins de 80 signes (audit) */
 }
 
 .lecon-section:last-of-type {
@@ -1233,7 +1239,8 @@ p { margin: 0 0 1em; }
   color: var(--accent);
 }
 
-.etapes h3 {
+.etapes h3,
+.etapes h2.titre-h3 {
   margin-bottom: 0.3em;
   font-size: 1.15rem;
 }
@@ -1262,7 +1269,8 @@ p { margin: 0 0 1em; }
   color: #f0d9a0;
 }
 
-.pause-essai h3 {
+.pause-essai h3,
+.pause-essai h2.titre-h3 {
   color: #fff;
 }
 
@@ -1283,7 +1291,8 @@ p { margin: 0 0 1em; }
 }
 
 .suite-cta h2,
-.suite-cta h3 {
+.suite-cta h3,
+.suite-cta h2.titre-h3 {
   color: #fff;
 }
 
@@ -1334,6 +1343,14 @@ p { margin: 0 0 1em; }
   color: #6f5518;
 }
 
+.page-hero .a-completer,
+.page-hero .etiquette-completer {
+  /* 08/12/2026 : brun illisible sur le bandeau sombre (contraste 2,4:1) → doré clair */
+  color: #f0d9a0;
+  border-color: rgba(240, 217, 160, 0.6);
+  background: rgba(240, 217, 160, 0.12);
+}
+
 p.a-completer,
 div.a-completer {
   display: block;
@@ -1372,7 +1389,8 @@ div.a-completer {
   color: #f0d9a0;
 }
 
-.parcours-carte h3 {
+.parcours-carte h3,
+.parcours-carte h2.titre-h3 {
   margin: 0.1em 0 0.4em;
   font-size: 2.2rem;
   font-weight: 400;
