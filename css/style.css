@@ -1440,3 +1440,22 @@ div.a-completer {
     transform: none;
   }
 }
+
+/* ===== Accueil : bandeau d'entrée et deux portes (vitrine d'expérience validée le 03/11/2026) ===== */
+.vitrine { padding-bottom: 0; }
+.vitrine-bandeau { max-width: 760px; margin: 0 auto 2em; text-align: center; }
+.vitrine-nom { font-size: 1.5rem; text-transform: uppercase; margin: 0 0 0.4em; }
+.vitrine-phrase { color: var(--text-muted); font-size: 1.1rem; margin: 0; }
+.vitrine-portes { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; max-width: 760px; margin: 0 auto; }
+.vitrine-porte { display: flex; flex-direction: column; gap: 6px; padding: 24px; border: 1px solid var(--border); border-radius: var(--radius); text-align: center; text-decoration: none; color: inherit; }
+.vitrine-porte b { font-size: 1.25rem; }
+.vitrine-porte:hover, .vitrine-porte:focus-visible { border-color: var(--accent-bright); }
+@media (max-width: 640px) { .vitrine-portes { grid-template-columns: 1fr; } }
+
+/* ===== Formulaire liste d'attente : pleine largeur sur téléphone (test WebKit iPhone du 18/12 : 236 px de large, 1 725 px de haut) ===== */
+.hs-form-frame { width: 100%; }
+@media (max-width: 640px) {
+  .placeholder-box { padding: 32px 0; border-left: 0; border-right: 0; }
+  #liste-attente > p, #liste-attente > .eyebrow { padding: 0 6px; }
+  #liste-attente > div { padding: 0; }
+}
