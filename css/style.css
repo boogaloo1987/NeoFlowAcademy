@@ -1459,3 +1459,9 @@ div.a-completer {
   #liste-attente > p, #liste-attente > .eyebrow { padding: 0 6px; }
   #liste-attente > div { padding: 0; }
 }
+
+/* ===== Spectacles : photo créditée et visuel du film Le cadeau (28/12/2026) ===== */
+.creation-figure { margin: 1em 0 1.5em; }
+.creation-figure .creation-visual { margin: 0; height: auto; }
+.creation-figure figcaption { margin-top: 8px; font-size: 0.9rem; color: var(--text-muted); }
+.creation-affiche { max-width: 560px; }
